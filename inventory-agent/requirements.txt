@@ -1,0 +1,19 @@
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+
+# LangGraph Orchestration and Memory
+langgraph
+langchain-core
+
+# MCP Client and Server (MCP SDK 2.x)
+mcp==2.3.0
+
+# API Request and Response Validation
+pydantic
+
+# Environment Configuration
+python-dotenv
+
+streamlit>=1.37,<2
+requests>=2.31,<3
